@@ -11,4 +11,5 @@ Projects built during my full-stack internship program.
 
 ## Backend (Node.js, Express, POstgreSQl, MongoDB)
 
-|[Task Manager](https://github.com/aboodsamad/Intern-abdelrahman-samad-Tasks-manager) | 
+|[Quotes API](https://github.com/aboodsamad/Intern-abdelrahman-samad-quotes-api) | REST API with full CRUD endpoints for managing quotes |
+|[Task Manager](https://github.com/aboodsamad/Intern-abdelrahman-samad-Tasks-manager) | Layered REST API for tasks with validation, error handling and PostgreSQL storage | 
