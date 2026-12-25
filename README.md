@@ -13,3 +13,6 @@ Projects built during my full-stack internship program.
 
 |[Quotes API](https://github.com/aboodsamad/Intern-abdelrahman-samad-quotes-api) | REST API with full CRUD endpoints for managing quotes |
 |[Task Manager](https://github.com/aboodsamad/Intern-abdelrahman-samad-Tasks-manager) | Layered REST API for tasks with validation, error handling and PostgreSQL storage | 
+|[Blog API](https://github.com/aboodsamad/Intern-abdelrahman-samad-Blog_API) | Layered REST API for posts, authors, categories and comments with relational queries and pagination in PostgreSQL |
+|[Authentication API](https://github.com/aboodsamad/Intern-abdelrahman-samad-Authentication-API) | User registration, login and logout with password hashing, JWT authentication and role-based access control |
+|[Reservation System API](https://github.com/aboodsamad/Intern-abdelrahman-samad-Reservation-System-API) | REST API for table reservations with availability checking, conflict prevention and data validation |
